@@ -6,7 +6,7 @@
   <title>Ichraq Elhantati — Développeuse Full-Stack & IA</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet" />
 
   <style>
     /* ─── CSS Variables ─── */
@@ -1522,6 +1522,48 @@
       .contact-grid { grid-template-columns: 1fr; }
       .contact-form { padding: 1.5rem; }
     }
+      /* ─── Sélecteur de langue ─── */
+    .nav-actions { display: flex; align-items: center; gap: 0.6rem; }
+    .lang-switch {
+      display: flex;
+      direction: ltr;
+      background: var(--bg-card);
+      border: 1px solid var(--border-card);
+      border-radius: 20px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .lang-switch button {
+      min-width: 34px; height: 32px;
+      padding: 0 8px;
+      border: none;
+      border-radius: 16px;
+      background: transparent;
+      color: var(--text-muted);
+      font: 600 0.8rem 'Inter', 'Cairo', sans-serif;
+      cursor: pointer;
+      transition: color 0.2s, background 0.2s;
+    }
+    .lang-switch button:hover { color: var(--text-primary); }
+    .lang-switch button[aria-pressed="true"] { background: #7c3aed; color: #fff; }
+    .lang-switch button:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .nav-hamburger { display: flex; }
+    }
+    @media (max-width: 480px) { .logo-name { display: none; } }
+
+    /* ─── Arabe : police et sens de lecture ─── */
+    html[lang="ar"] body,
+    html[lang="ar"] body :not(.hero-tech-card, .hero-tech-card *, .lang-switch, .lang-switch *, .logo-circle, .skill-tag, .project-tag) {
+      font-family: 'Cairo', 'Inter', sans-serif !important;
+      letter-spacing: 0 !important;
+    }
+    [dir="rtl"] .hero-tech-card { direction: ltr; }
+    [dir="rtl"] .nav-links a::after { left: auto; right: 0; }
+    [dir="rtl"] .mobile-menu ul li a:hover { padding-left: 0.5rem; padding-right: 1rem; }
+    [dir="rtl"] .contact-card:hover { transform: translateX(-4px); }
+    [dir="rtl"] .contact-detail a { unicode-bidi: isolate; direction: ltr; display: inline-block; }
   </style>
 </head>
 <body>
@@ -1540,10 +1582,17 @@
       <li><a href="#projets">Projets</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <button class="theme-toggle" id="theme-toggle" title="Changer le thème">🌙</button>
-    <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Langue / Language / اللغة">
+        <button type="button" data-lang="fr" lang="fr" title="Français" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ar" lang="ar" title="العربية" aria-pressed="false">ع</button>
+      </div>
+      <button class="theme-toggle" id="theme-toggle" title="Changer le thème">🌙</button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 
   <div class="mobile-menu" id="mobile-menu">
@@ -1581,7 +1630,7 @@
           <div class="hero-buttons">
             <a href="#projets" class="btn-primary">Voir mes projets</a>
             <a href="#contact" class="btn-ghost">Me contacter</a>
-            <a href="cv.pdf" download class="btn-cv">📄 Télécharger CV</a>
+            <a href="cv.pdf" data-cv-link download class="btn-cv">📄 Télécharger CV</a>
           </div>
         </div>
 
@@ -2131,6 +2180,7 @@
     <p class="footer-tagline">Développé avec ❤️ et beaucoup de café ☕</p>
   </footer>
 
+  <script src="i18n.js"></script>
   <script>
     // ─── Navbar: scroll glass effect ───
     const navbar = document.getElementById('navbar');
@@ -2204,9 +2254,10 @@
       let charIdx = 0;
       let deleting = false;
       let pause = false;
+      document.addEventListener('langchange', () => { charIdx = 0; deleting = false; });
 
       function tick() {
-        const phrase = phrases[phraseIdx];
+        const phrase = t(phrases[phraseIdx]);
         if (pause) {
           pause = false;
           setTimeout(tick, 1400);
@@ -2266,7 +2317,7 @@
     document.getElementById('contact-form').addEventListener('submit', async (e) => {
       e.preventDefault();
       const btn = e.target.querySelector('.btn-submit');
-      btn.textContent = 'Envoi en cours...';
+      btn.textContent = t('Envoi en cours...');
       btn.disabled = true;
       try {
         const res = await fetch(e.target.action, {
@@ -2275,16 +2326,16 @@
           headers: { 'Accept': 'application/json' }
         });
         if (res.ok) {
-          btn.textContent = '✓ Message envoyé !';
+          btn.textContent = t('✓ Message envoyé !');
           btn.style.background = 'linear-gradient(135deg, #10b981, #06b6d4)';
           e.target.reset();
-          setTimeout(() => { btn.textContent = 'Envoyer le message'; btn.style.background = ''; btn.disabled = false; }, 4000);
+          setTimeout(() => { btn.textContent = t('Envoyer le message'); btn.style.background = ''; btn.disabled = false; }, 4000);
         } else {
-          btn.textContent = 'Erreur, réessayez';
+          btn.textContent = t('Erreur, réessayez');
           btn.disabled = false;
         }
       } catch {
-        btn.textContent = 'Erreur, réessayez';
+        btn.textContent = t('Erreur, réessayez');
         btn.disabled = false;
       }
     });

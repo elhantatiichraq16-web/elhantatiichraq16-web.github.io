@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CV — Ichraq Elhantati</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -380,9 +380,55 @@
     .page { width: 210mm; margin: 0; }
     @page { margin: 0; size: A4; }
   }
+
+  /* ── Barre de langue (écran seulement) ── */
+  .cv-bar {
+    max-width: 210mm;
+    margin: 0 auto;
+    padding: 10px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .lang-switch { display: flex; direction: ltr; border: 1px solid #c4b5fd; border-radius: 20px; padding: 3px; }
+  .lang-switch button {
+    min-width: 38px; height: 32px; padding: 0 10px;
+    border: none; border-radius: 16px; background: transparent; color: #5b21b6;
+    font: 600 13px 'Inter', 'Cairo', sans-serif; cursor: pointer;
+  }
+  .lang-switch button[aria-pressed="true"] { background: #6d28d9; color: #fff; }
+  .lang-switch button:focus-visible, .cv-download:focus-visible { outline: 2px solid #06b6d4; outline-offset: 2px; }
+  .cv-download { color: #5b21b6; font-size: 13px; font-weight: 600; text-decoration: none; }
+  .cv-download:hover { text-decoration: underline; }
+  @media print { .cv-bar { display: none; } }
+
+  /* ── Arabe : police et sens de lecture ── */
+  html[lang="ar"] body, html[lang="ar"] .page * {
+    font-family: 'Cairo', 'Inter', sans-serif;
+    letter-spacing: 0;
+  }
+  html[lang="ar"] .page * { line-height: 1.4; }
+  [dir="rtl"] .exp-item { padding-left: 0; padding-right: 12px; border-left: none; border-right: 2px solid #e9d5ff; }
+  [dir="rtl"] .exp-item::before { left: auto; right: -5px; }
+  [dir="rtl"] .exp-desc li { padding-left: 0; padding-right: 10px; }
+  [dir="rtl"] .exp-desc li::before { left: auto; right: 0; }
+  [dir="rtl"] .pro-badge { margin-left: 0; margin-right: 6px; }
+  [dir="rtl"] .profile-box { border-left: none; border-right: 3px solid #8b5cf6; border-radius: 8px 0 0 8px; }
+  [dir="rtl"] .stack-line { font-style: normal; }
+  [dir="rtl"] .softskill::before { content: "◂ "; }
+  [dir="rtl"] .contact-item a { direction: ltr; unicode-bidi: isolate; }
 </style>
 </head>
 <body>
+<div class="cv-bar">
+      <div class="lang-switch" role="group" aria-label="Langue / Language / اللغة">
+        <button type="button" data-lang="fr" lang="fr" title="Français" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+        <button type="button" data-lang="ar" lang="ar" title="العربية" aria-pressed="false">ع</button>
+      </div>
+  <a class="cv-download" href="cv.pdf" data-cv-link download>⬇ Télécharger le PDF</a>
+</div>
 <div class="page">
 
   <!-- ══════════════ SIDEBAR ══════════════ -->
@@ -680,5 +726,6 @@
 
   </main>
 </div>
+<script src="i18n.js"></script>
 </body>
 </html>
