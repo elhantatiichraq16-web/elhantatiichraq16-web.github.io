@@ -5,8 +5,13 @@
 (function () {
   const DICT = {
     /* ── Titres d'onglet ── */
-    'Ichraq Elhantati — Développeuse Full-Stack &amp; IA': ['Ichraq Elhantati — Full-Stack &amp; AI Developer', 'Ichraq Elhantati — مطورة Full-Stack وذكاء اصطناعي'],
-    'CV — Ichraq Elhantati': ['Resume — Ichraq Elhantati', 'السيرة الذاتية — Ichraq Elhantati'],
+    'Ichraq Elhantati — Développeuse Full-Stack &amp; IA': ['Ichraq Elhantati — Full-Stack &amp; AI Developer', 'إشراق الهنتاتي — مطورة Full-Stack وذكاء اصطناعي'],
+    'CV — Ichraq Elhantati': ['Resume — Ichraq Elhantati', 'السيرة الذاتية — إشراق الهنتاتي'],
+
+    /* ── Nom ── */
+    'Ichraq Elhantati': ['Ichraq Elhantati', 'إشراق الهنتاتي'],
+    'ICHRAQ<br>ELHANTATI': ['ICHRAQ<br>ELHANTATI', 'إشراق<br>الهنتاتي'],
+    'Ichraq Elhantati © 2026': ['Ichraq Elhantati © 2026', 'إشراق الهنتاتي © 2026'],
 
     /* ── Menu ── */
     'Accueil': ['Home', 'الرئيسية'],
