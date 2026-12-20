@@ -30,7 +30,7 @@
     "Développeuse Full-Stack spécialisée dans la création d'applications web robustes et performantes, avec une formation de 8 mois en IA &amp; Automatisation.": [
       'Full-Stack Developer specialized in building robust, high-performance web applications, with 8 months of training in AI &amp; Automation.',
       'مطورة Full-Stack متخصصة في إنشاء تطبيقات ويب متينة وعالية الأداء، مع تكوين لمدة 8 أشهر في الذكاء الاصطناعي والأتمتة.'],
-    'Voir mes projets': ['View my projects', 'شاهد مشاريعي'],
+    'Voir mes projets': ['View my projects', 'تصفّح مشاريعي'],
     'Me contacter': ['Contact me', 'تواصل معي'],
     '📄 Télécharger CV': ['📄 Download resume', '📄 تحميل السيرة الذاتية'],
     '# Ma stack technique': ['# My tech stack', '# My tech stack'],
@@ -43,15 +43,15 @@
     'Qui suis-je et quelle est mon histoire ?': ['Who am I and what is my story?', 'من أنا وما هي قصتي؟'],
     "Passionnée par le développement logiciel et les systèmes d'information, j'ai de l'expérience dans la création d'applications web performantes et de solutions métier robustes.": [
       'Passionate about software development and information systems, I have experience building high-performance web applications and robust business solutions.',
-      'شغوفة بتطوير البرمجيات وأنظمة المعلومات، ولدي خبرة في إنشاء تطبيقات ويب عالية الأداء وحلول مهنية متينة.'],
+      'شغوفة بتطوير البرمجيات وأنظمة المعلومات، ولدي خبرة في إنشاء تطبيقات ويب عالية الأداء وحلول أعمال متينة.'],
     'Formation de 8 mois en <strong>IA &amp; Automatisation chez ABA Technology</strong> — Python, Machine Learning et automatisation de processus.': [
-      '8-month training in <strong>AI &amp; Automation at ABA Technology</strong> — Python, Machine Learning and process automation.',
+      '8-month training program in <strong>AI &amp; Automation at ABA Technology</strong> — Python, Machine Learning and process automation.',
       'تكوين لمدة 8 أشهر في <strong>الذكاء الاصطناعي والأتمتة لدى <bdi>ABA Technology</bdi></strong> — <bdi>Python</bdi> والتعلم الآلي وأتمتة العمليات.'],
     'Sérieuse et motivée, je suis soucieuse de la qualité du code et des bonnes pratiques de développement.': [
-      'Serious and motivated, I care about code quality and development best practices.',
+      'Dedicated and motivated, I care about code quality and development best practices.',
       'جادة ومتحمسة، وأحرص على جودة الشيفرة البرمجية وعلى أفضل ممارسات التطوير.'],
     'IA &amp; Automatisation': ['AI &amp; Automation', 'الذكاء الاصطناعي والأتمتة'],
-    'Formation de 8 mois · Python · Machine Learning · Automatisation de processus': ['8-month training · Python · Machine Learning · Process automation', 'تكوين لمدة 8 أشهر · Python · التعلم الآلي · أتمتة العمليات'],
+    'Formation de 8 mois · Python · Machine Learning · Automatisation de processus': ['8-month training program · Python · Machine Learning · Process automation', 'تكوين لمدة 8 أشهر · Python · التعلم الآلي · أتمتة العمليات'],
     'Projets réalisés': ['Completed projects', 'مشاريع منجزة'],
     '8 mois': ['8 months', '8 أشهر'],
     'Formation IA intensive': ['Intensive AI training', 'تكوين مكثف في الذكاء الاصطناعي'],
@@ -61,10 +61,10 @@
     'Mon <span class="gradient-text">Parcours</span>': ['My <span class="gradient-text">Journey</span>', '<span class="gradient-text">مساري</span>'],
     'Formation et expériences professionnelles': ['Education and professional experience', 'التكوين والخبرات المهنية'],
     'Formation intensive en Intelligence Artificielle, Machine Learning et automatisation de processus métier.': [
-      'Intensive training in Artificial Intelligence, Machine Learning and business process automation.',
-      'تكوين مكثف في الذكاء الاصطناعي والتعلم الآلي وأتمتة العمليات المهنية.'],
+      'Intensive training program in Artificial Intelligence, Machine Learning and business process automation.',
+      'تكوين مكثف في الذكاء الاصطناعي والتعلم الآلي وأتمتة إجراءات العمل.'],
     "Diplôme — Génie Logiciel et Systèmes d'Information": ['Degree — Software Engineering and Information Systems', 'دبلوم — هندسة البرمجيات وأنظمة المعلومات'],
-    'ENSA Kénitra': ['ENSA Kénitra', 'ENSA القنيطرة'],
+    'ENSA Kénitra': ['ENSA Kénitra', 'المدرسة الوطنية للعلوم التطبيقية (ENSA) — القنيطرة'],
     "Ingénierie logicielle, architecture des systèmes d'information et développement web avancé.": [
       'Software engineering, information systems architecture and advanced web development.',
       'هندسة البرمجيات، ومعمارية أنظمة المعلومات، وتطوير الويب المتقدم.'],
@@ -72,7 +72,7 @@
     "Conception et développement d'une application web complète de gestion de factures en environnement professionnel.": [
       'Design and development of a complete invoice management web application in a professional environment.',
       'تصميم وتطوير تطبيق ويب متكامل لإدارة الفواتير في بيئة مهنية.'],
-    'Développement Informatique': ['Software Development', 'التطوير المعلوماتي'],
+    'Développement Informatique': ['Software Development', 'تطوير البرمجيات'],
     'Fondamentaux du développement logiciel, bases de données et bonnes pratiques de programmation.': [
       'Fundamentals of software development, databases and programming best practices.',
       'أساسيات تطوير البرمجيات وقواعد البيانات وأفضل ممارسات البرمجة.'],
@@ -135,7 +135,7 @@
 
     /* ── Contact et pied de page ── */
     'Me <span class="gradient-text">Contacter</span>': ['Contact <span class="gradient-text">Me</span>', 'تواصل <span class="gradient-text">معي</span>'],
-    'Disponible pour toute opportunité professionnelle.': ['Available for any professional opportunity.', 'متاحة لأي فرصة مهنية.'],
+    'Disponible pour toute opportunité professionnelle.': ['Open to any professional opportunity.', 'متاحة لأي فرصة مهنية.'],
     'Email': ['Email', 'البريد الإلكتروني'],
     'Localisation': ['Location', 'الموقع'],
     'Rabat-Salé-Zemmour-Zaër, Maroc': ['Rabat-Salé-Zemmour-Zaër, Morocco', 'الرباط سلا زمور زعير، المغرب'],
@@ -149,7 +149,7 @@
     'Envoyer le message': ['Send message', 'إرسال الرسالة'],
     'Envoi en cours...': ['Sending...', 'جارٍ الإرسال...'],
     '✓ Message envoyé !': ['✓ Message sent!', '✓ تم إرسال الرسالة!'],
-    'Erreur, réessayez': ['Error, please try again', 'حدث خطأ، حاول مرة أخرى'],
+    'Erreur, réessayez': ['Error, please try again', 'حدث خطأ، يرجى إعادة المحاولة'],
     'Développé avec ❤️ et beaucoup de café ☕': ['Built with ❤️ and lots of coffee ☕', 'طُوّر بـ ❤️ والكثير من القهوة ☕'],
 
     /* ── CV ── */
@@ -157,8 +157,8 @@
     'Développeuse Full-Stack<br>IA &amp; Automatisation': ['Full-Stack Developer<br>AI &amp; Automation', 'مطورة Full-Stack<br>الذكاء الاصطناعي والأتمتة'],
     'IA &amp; Automatisation (AOT)': ['AI &amp; Automation (AOT)', 'الذكاء الاصطناعي والأتمتة (AOT)'],
     '8 mois — Formation intensive': ['8 months — Intensive training', '8 أشهر — تكوين مكثف'],
-    'Diplôme Développement Informatique': ['Diploma in Software Development', 'دبلوم التطوير المعلوماتي'],
-    'Baccalauréat SVT': ['Baccalaureate — Life and Earth Sciences', 'باكالوريا علوم الحياة والأرض'],
+    'Diplôme Développement Informatique': ['Diploma in Software Development', 'دبلوم تطوير البرمجيات'],
+    'Baccalauréat SVT': ['High School Diploma (Baccalaureate) — Life and Earth Sciences', 'باكالوريا علوم الحياة والأرض'],
     'Technologies': ['Technologies', 'التقنيات'],
     'Automatisation': ['Automation', 'الأتمتة'],
     'Langues': ['Languages', 'اللغات'],
@@ -167,19 +167,19 @@
     'Anglais': ['English', 'الإنجليزية'],
     'Soft Skills': ['Soft Skills', 'المهارات الشخصية'],
     "Organisation &amp; rigueur &nbsp;|&nbsp; Esprit d'équipe &nbsp;|&nbsp; Adaptabilité &nbsp;|&nbsp; Esprit critique &nbsp;|&nbsp; Apprentissage rapide": [
-      'Organization &amp; rigor &nbsp;|&nbsp; Teamwork &nbsp;|&nbsp; Adaptability &nbsp;|&nbsp; Critical thinking &nbsp;|&nbsp; Fast learner',
+      'Organization &amp; attention to detail &nbsp;|&nbsp; Teamwork &nbsp;|&nbsp; Adaptability &nbsp;|&nbsp; Critical thinking &nbsp;|&nbsp; Quick learning',
       'التنظيم والدقة &nbsp;|&nbsp; روح الفريق &nbsp;|&nbsp; القدرة على التكيف &nbsp;|&nbsp; التفكير النقدي &nbsp;|&nbsp; سرعة التعلم'],
     'Profil': ['Profile', 'الملف الشخصي'],
     "Développeuse Full-Stack passionnée par la création d'applications web performantes et la qualité du code. Expérimentée en <strong>JavaScript, Node.js et développement web moderne</strong>, avec une solide maîtrise des bases de données relationnelles. Après une formation intensive de 8 mois en <strong>IA &amp; Automatisation chez ABA Technology</strong>, je continue d'explorer le Machine Learning et l'automatisation de processus. Rigoureuse, autonome et orientée résultats, je cherche à intégrer une équipe dynamique pour contribuer à des projets ambitieux.": [
-      'Full-Stack Developer passionate about building high-performance web applications and about code quality. Experienced in <strong>JavaScript, Node.js and modern web development</strong>, with a solid command of relational databases. After an intensive 8-month training in <strong>AI &amp; Automation at ABA Technology</strong>, I continue to explore Machine Learning and process automation. Rigorous, autonomous and results-oriented, I am looking to join a dynamic team and contribute to ambitious projects.',
-      'مطورة Full-Stack شغوفة بإنشاء تطبيقات ويب عالية الأداء وبجودة الشيفرة البرمجية. لدي خبرة في <strong>JavaScript وNode.js وتطوير الويب الحديث</strong>، مع إتقان جيد لقواعد البيانات العلائقية. بعد تكوين مكثف لمدة 8 أشهر في <strong>الذكاء الاصطناعي والأتمتة لدى ABA Technology</strong>، أواصل استكشاف التعلم الآلي وأتمتة العمليات. دقيقة ومستقلة وموجهة نحو النتائج، أبحث عن الانضمام إلى فريق ديناميكي للمساهمة في مشاريع طموحة.'],
+      'Full-Stack Developer passionate about building high-performance web applications and about code quality. Experienced in <strong>JavaScript, Node.js and modern web development</strong>, with a solid command of relational databases. After an intensive 8-month training program in <strong>AI &amp; Automation at ABA Technology</strong>, I continue to explore Machine Learning and process automation. Detail-oriented, autonomous and results-driven, I am looking to join a dynamic team and contribute to ambitious projects.',
+      'مطورة Full-Stack شغوفة بإنشاء تطبيقات ويب عالية الأداء وبجودة الشيفرة البرمجية. لدي خبرة في <strong>JavaScript وNode.js وتطوير الويب الحديث</strong>، مع إتقان جيد لقواعد البيانات العلائقية. بعد تكوين مكثف لمدة 8 أشهر في <strong>الذكاء الاصطناعي والأتمتة لدى ABA Technology</strong>، أواصل استكشاف التعلم الآلي وأتمتة العمليات. أتميز بالدقة والاستقلالية والتركيز على النتائج، وأبحث عن الانضمام إلى فريق ديناميكي للمساهمة في مشاريع طموحة.'],
     'Expérience Professionnelle': ['Professional Experience', 'الخبرة المهنية'],
     'Développeuse Full-Stack <span class="pro-badge">Freelance</span>': ['Full-Stack Developer <span class="pro-badge">Freelance</span>', 'مطورة Full-Stack <span class="pro-badge">عمل حر</span>'],
     'CRM Admissions — École de commerce internationale': ['Admissions CRM — International business school', 'نظام CRM للقبول — مدرسة تجارة دولية'],
     'Juil – Nov 2026': ['Jul – Nov 2026', 'يوليوز – نونبر 2026'],
-    "CRM sur mesure : pipeline kanban des candidats, statuts métier, suivi du chiffre d'affaires": ['Custom CRM: kanban pipeline of applicants, business statuses, revenue tracking', 'نظام CRM مخصص: متابعة المرشحين عبر لوحة كانبان، وحالات مهنية، وتتبع رقم المعاملات'],
+    "CRM sur mesure : pipeline kanban des candidats, statuts métier, suivi du chiffre d'affaires": ['Custom CRM: kanban pipeline of applicants, custom statuses, revenue tracking', 'نظام CRM مخصص: متابعة المرشحين عبر لوحة كانبان، وحالات متابعة مخصصة، وتتبع رقم المعاملات'],
     'Captation automatique des leads (site web, landing page) via API REST, e-mails automatiques': ['Automatic lead capture (website, landing page) via REST API, automated emails', 'التقاط تلقائي للعملاء المحتملين (الموقع، صفحة الهبوط) عبر REST API، ورسائل بريد تلقائية'],
-    'Mise en production sur AWS EC2 (Docker, HTTPS, sauvegardes), déploiement GitHub Actions': ['Production release on AWS EC2 (Docker, HTTPS, backups), GitHub Actions deployment', 'النشر في بيئة الإنتاج على AWS EC2 (Docker وHTTPS ونسخ احتياطية) عبر GitHub Actions'],
+    'Mise en production sur AWS EC2 (Docker, HTTPS, sauvegardes), déploiement GitHub Actions': ['Deployed to production on AWS EC2 (Docker, HTTPS, backups) with GitHub Actions', 'النشر في بيئة الإنتاج على AWS EC2 (Docker وHTTPS ونسخ احتياطية) عبر GitHub Actions'],
     'Tech : Laravel, PHP, Docker, AWS EC2, GitHub Actions, API REST': ['Tech: Laravel, PHP, Docker, AWS EC2, GitHub Actions, REST API', 'التقنيات: <bdi>Laravel, PHP, Docker, AWS EC2, GitHub Actions, REST API</bdi>'],
     'Développeuse Symfony <span class="pro-badge">Expérience Pro</span>': ['Symfony Developer <span class="pro-badge">Work Experience</span>', 'مطورة Symfony <span class="pro-badge">خبرة مهنية</span>'],
     'Proxisoft — Rabat': ['Proxisoft — Rabat', 'Proxisoft — الرباط'],
@@ -199,7 +199,7 @@
     'iCity GED — Digitalisation documentaire': ['iCity GED — Document Digitization', 'iCity GED — رقمنة الوثائق'],
     'Gestion électronique de documents (ABA Technology) : OCR des documents scannés, recherche plein texte, réception par e-mail, archivage, suivi des marchés et des achats, droits par rôle': [
       'Electronic document management (ABA Technology): OCR of scanned documents, full-text search, email intake, archiving, contract and purchase tracking, role-based permissions',
-      'إدارة إلكترونية للوثائق (ABA Technology): التعرف الضوئي على الوثائق الممسوحة (OCR)، البحث في النص الكامل، الاستقبال عبر البريد، الأرشفة، تتبع الصفقات والمشتريات، الصلاحيات حسب الأدوار'],
+      'إدارة إلكترونية للوثائق (ABA Technology): التعرف الضوئي على الوثائق الممسوحة ضوئياً (OCR)، البحث في النص الكامل، الاستقبال عبر البريد، الأرشفة، تتبع الصفقات والمشتريات، الصلاحيات حسب الأدوار'],
     "Module ERP de gestion des employés, congés, fiches de paie et organigrammes d'entreprise": ['ERP module for managing employees, leave, payslips and company organization charts', 'وحدة ERP لإدارة الموظفين والإجازات وكشوف الأجور والهياكل التنظيمية'],
     'Application de création, suivi et tableau de bord des factures (Proxisoft)': ['Application for creating and tracking invoices, with a dashboard (Proxisoft)', 'تطبيق لإنشاء الفواتير وتتبعها مع لوحة قيادة (Proxisoft)'],
     'Gestion des patients, plannings et rendez-vous médicaux': ['Management of patients, schedules and medical appointments', 'إدارة المرضى والجداول الزمنية والمواعيد الطبية'],
