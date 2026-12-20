@@ -45,13 +45,13 @@
       'Passionate about software development and information systems, I have experience building high-performance web applications and robust business solutions.',
       'شغوفة بتطوير البرمجيات وأنظمة المعلومات، ولدي خبرة في إنشاء تطبيقات ويب عالية الأداء وحلول أعمال متينة.'],
     'Formation de 8 mois en <strong>IA &amp; Automatisation chez ABA Technology</strong> — Python, Machine Learning et automatisation de processus.': [
-      '8-month training program in <strong>AI &amp; Automation at ABA Technology</strong> — Python, Machine Learning and process automation.',
+      '8 months of training in <strong>AI &amp; Automation at ABA Technology</strong> — Python, Machine Learning and process automation.',
       'تكوين لمدة 8 أشهر في <strong>الذكاء الاصطناعي والأتمتة لدى <bdi>ABA Technology</bdi></strong> — <bdi>Python</bdi> والتعلم الآلي وأتمتة العمليات.'],
     'Sérieuse et motivée, je suis soucieuse de la qualité du code et des bonnes pratiques de développement.': [
       'Dedicated and motivated, I care about code quality and development best practices.',
       'جادة ومتحمسة، وأحرص على جودة الشيفرة البرمجية وعلى أفضل ممارسات التطوير.'],
     'IA &amp; Automatisation': ['AI &amp; Automation', 'الذكاء الاصطناعي والأتمتة'],
-    'Formation de 8 mois · Python · Machine Learning · Automatisation de processus': ['8-month training program · Python · Machine Learning · Process automation', 'تكوين لمدة 8 أشهر · Python · التعلم الآلي · أتمتة العمليات'],
+    'Formation de 8 mois · Python · Machine Learning · Automatisation de processus': ['8 months of training · Python · Machine Learning · Process automation', 'تكوين لمدة 8 أشهر · Python · التعلم الآلي · أتمتة العمليات'],
     'Projets réalisés': ['Completed projects', 'مشاريع منجزة'],
     '8 mois': ['8 months', '8 أشهر'],
     'Formation IA intensive': ['Intensive AI training', 'تكوين مكثف في الذكاء الاصطناعي'],
@@ -171,7 +171,7 @@
       'التنظيم والدقة &nbsp;|&nbsp; روح الفريق &nbsp;|&nbsp; القدرة على التكيف &nbsp;|&nbsp; التفكير النقدي &nbsp;|&nbsp; سرعة التعلم'],
     'Profil': ['Profile', 'الملف الشخصي'],
     "Développeuse Full-Stack passionnée par la création d'applications web performantes et la qualité du code. Expérimentée en <strong>JavaScript, Node.js et développement web moderne</strong>, avec une solide maîtrise des bases de données relationnelles. Après une formation intensive de 8 mois en <strong>IA &amp; Automatisation chez ABA Technology</strong>, je continue d'explorer le Machine Learning et l'automatisation de processus. Rigoureuse, autonome et orientée résultats, je cherche à intégrer une équipe dynamique pour contribuer à des projets ambitieux.": [
-      'Full-Stack Developer passionate about building high-performance web applications and about code quality. Experienced in <strong>JavaScript, Node.js and modern web development</strong>, with a solid command of relational databases. After an intensive 8-month training program in <strong>AI &amp; Automation at ABA Technology</strong>, I continue to explore Machine Learning and process automation. Detail-oriented, autonomous and results-driven, I am looking to join a dynamic team and contribute to ambitious projects.',
+      'Full-Stack Developer passionate about building high-performance web applications and about code quality. Experienced in <strong>JavaScript, Node.js and modern web development</strong>, with a solid command of relational databases. After 8 months of intensive training in <strong>AI &amp; Automation at ABA Technology</strong>, I continue to explore Machine Learning and process automation. Detail-oriented, autonomous and results-driven, I am looking to join a dynamic team and contribute to ambitious projects.',
       'مطورة Full-Stack شغوفة بإنشاء تطبيقات ويب عالية الأداء وبجودة الشيفرة البرمجية. لدي خبرة في <strong>JavaScript وNode.js وتطوير الويب الحديث</strong>، مع إتقان جيد لقواعد البيانات العلائقية. بعد تكوين مكثف لمدة 8 أشهر في <strong>الذكاء الاصطناعي والأتمتة لدى ABA Technology</strong>، أواصل استكشاف التعلم الآلي وأتمتة العمليات. أتميز بالدقة والاستقلالية والتركيز على النتائج، وأبحث عن الانضمام إلى فريق ديناميكي للمساهمة في مشاريع طموحة.'],
     'Expérience Professionnelle': ['Professional Experience', 'الخبرة المهنية'],
     'Développeuse Full-Stack <span class="pro-badge">Freelance</span>': ['Full-Stack Developer <span class="pro-badge">Freelance</span>', 'مطورة Full-Stack <span class="pro-badge">عمل حر</span>'],
