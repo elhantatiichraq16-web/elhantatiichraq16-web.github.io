@@ -63,7 +63,7 @@
     'Formation intensive en Intelligence Artificielle, Machine Learning et automatisation de processus métier.': [
       'Intensive training program in Artificial Intelligence, Machine Learning and business process automation.',
       'تكوين مكثف في الذكاء الاصطناعي والتعلم الآلي وأتمتة إجراءات العمل.'],
-    "Diplôme — Génie Logiciel et Systèmes d'Information": ['Degree — Software Engineering and Information Systems', 'دبلوم — هندسة البرمجيات وأنظمة المعلومات'],
+    "Diplôme — Génie Logiciel et Systèmes d'Information": ["Bachelor's Degree — Software Engineering and Information Systems", 'دبلوم — هندسة البرمجيات وأنظمة المعلومات'],
     'ENSA Kénitra': ['ENSA Kénitra', 'المدرسة الوطنية للعلوم التطبيقية (ENSA) — القنيطرة'],
     "Ingénierie logicielle, architecture des systèmes d'information et développement web avancé.": [
       'Software engineering, information systems architecture and advanced web development.',
